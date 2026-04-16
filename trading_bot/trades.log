@@ -1,0 +1,2 @@
+2026-04-16 18:32:03,525 | INFO | req: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'price': None}
+2026-04-16 18:32:03,526 | ERROR | API Secret required for private endpoints
